@@ -1,0 +1,52 @@
+@import "tailwindcss";
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  /* color set by Tailwind classes in JSX */
+  text-decoration: inherit;
+}
+a:hover {
+  /* color set by Tailwind classes in JSX */
+}
+
+body {
+  @apply bg-gray-100 text-gray-900 m-0 min-w-[320px] min-h-screen flex place-items-center;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  /* color set by Tailwind classes in JSX */
+}
+
+button {
+  @apply rounded-lg border border-transparent px-4 py-2 text-base font-semibold font-sans bg-blue-600 text-white cursor-pointer transition;
+}
+button:hover {
+  @apply bg-blue-700 text-white;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    /* color set by Tailwind classes in JSX */
+  }
+  a:hover {
+    /* color set by Tailwind classes in JSX */
+  }
+  button {
+    /* color set by Tailwind classes in JSX */
+  }
+}
